@@ -40,7 +40,7 @@ module Input
       $GameSpeed = 0 if $GameSpeed >= SPEEDUP_STAGES.size
       $PokemonSystem.battle_speed = $GameSpeed if $PokemonSystem && $PokemonSystem.only_speedup_battles == 1
       $RefreshEventsForTurbo = true
-      echoln "[Delta Speed Up] Speed changed: x#{SPEEDUP_STAGES[$GameSpeed]} (#{$GameSpeed})"
+      echoln "[Delta Speed Up] Speed changed: x#{SPEEDUP_STAGES[$GameSpeed]} (#{$GameSpeed})" if $DEBUG
     end
   end
 end
@@ -148,7 +148,7 @@ class Game_Map
 
   def update
     if $RefreshEventsForTurbo
-      echoln "UNSCALED #{System.unscaled_uptime} * #{SPEEDUP_STAGES[$GameSpeed]} - #{$GameSpeed}"
+      echoln "UNSCALED #{System.unscaled_uptime} * #{SPEEDUP_STAGES[$GameSpeed]} - #{$GameSpeed}" if $DEBUG
       $game_map.events.each_value { |event| event.pbResetInterpreterWaitCount } if $game_map&.events
       @scroll_timer_start = System.uptime/SPEEDUP_STAGES[SPEEDUP_STAGES.size-1] if (@scroll_distance_x || 0) != 0 || (@scroll_distance_y || 0) != 0
       $CurrentMsgWindow.pbResetWaitCounter if $game_temp.message_window_showing && $CurrentMsgWindow
@@ -247,65 +247,11 @@ MenuHandlers.add(:options_menu, :battle_speed, {
 })
 
 #===============================================================================#
-# Scene_Map HUD
+# HUD de debug retire (audit F-10 / F-SCRIPT-03, 2026-06-23)
+# L'overlay "Speed x..." permanent en jeu et en combat a ete supprime.
 #===============================================================================#
-class Scene_Map
-  alias delta_speedup_update_scene update unless method_defined?(:delta_speedup_update_scene)
 
-  def update
-    delta_speedup_update_scene
-    create_speed_hud unless @delta_speed_hud
-    update_speed_hud if @delta_speed_hud
-  end
-
-  def create_speed_hud
-    return unless @spriteset && @spriteset.viewport1
-    @delta_speed_hud = BitmapSprite.new(120, 48, @spriteset.viewport1)
-    @delta_speed_hud.z = 9999
-    update_speed_hud
-  end
-
-  def update_speed_hud
-    return unless @delta_speed_hud
-    @delta_speed_hud.bitmap.clear
-    text = "Speed x#{SPEEDUP_STAGES[$GameSpeed]}"
-    pbDrawTextPositions(@delta_speed_hud.bitmap, [[text, 0, 0, :left, Color.new(255,255,255), Color.new(0,0,0)]])
-  end
-end
-
-# --- HUD "Speed x…" en combat (safe hook) ---
-class Scene_Battle
-  # On n'alias pas si 'update' n'existe pas encore ; on appellera 'super' le cas échéant.
-  alias delta_speedup_update_btl update if method_defined?(:update)
-
-  def update
-    if defined?(delta_speedup_update_btl)
-      delta_speedup_update_btl
-    else
-      super   # Scene_Base#update existe, donc on a toujours quelque chose à appeler
-    end
-    create_speed_hud unless @delta_speed_hud
-    update_speed_hud if @delta_speed_hud
-  end
-
-  def create_speed_hud
-    # Choix d'un viewport valide
-    vp = (instance_variable_defined?(:@viewport) && @viewport) ||
-         (instance_variable_defined?(:@viewport1) && @viewport1)
-    return unless vp
-    @delta_speed_hud = BitmapSprite.new(120, 48, vp)
-    @delta_speed_hud.z = 9999
-    update_speed_hud
-  end
-
-  def update_speed_hud
-    return unless @delta_speed_hud
-    @delta_speed_hud.bitmap.clear
-    text = "Speed x#{SPEEDUP_STAGES[$GameSpeed]}"
-    pbDrawTextPositions(@delta_speed_hud.bitmap,
-      [[text, 0, 0, :left, Color.new(255,255,255), Color.new(0,0,0)]]
-    )
-  end
-end
+# (HUD "Speed x..." de combat retire — audit F-10 / F-SCRIPT-03, 2026-06-23 :
+#  le hook fragile sur Scene_Battle#update a egalement ete supprime.)
 
 
