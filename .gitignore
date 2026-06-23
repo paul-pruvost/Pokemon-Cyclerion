@@ -1,0 +1,6 @@
+# Sauvegardes créées par tools/rxcodec.py avant édition d'une map (rollback local)
+*.rxdata.bak
+
+# Cache Python des outils
+__pycache__/
+*.pyc
