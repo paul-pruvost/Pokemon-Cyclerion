@@ -1,16 +1,19 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [002] # Route 1
-Land,11
+Land,21
     20,PIDGEY,2,4
     20,SEEDOT,2,4
-    20,SKITTY,2,4
-    15,BUDEW,2,4
-    15,SHROOMISH,2,4
-    10,PIDGEY,5
-    10,SNOVER,3,4
-    10,MAGNEMITE,3,4
-    5,EEVEE,3,4
+    10,SKITTY,2,4
+    10,ZIGZAGOON,2,4
+    10,BUDEW,2,4
+    10,SHROOMISH,2,4
+    5,PIDGEY,4,5
+    5,WURMPLE,2,4
+    4,POOCHYENA,3,5
+    4,SNOVER,3,4
+    1,MAGNEMITE,3,4
+    1,EEVEE,3,5
 #-------------------------------
 [033] # Oakridge City
 Water,2
@@ -30,39 +33,49 @@ SuperRod
     20,STARYU,5,7
 #-------------------------------
 [083] # Route 2
-Land,11
-    20,PIDGEY,3,5
+Land,21
     20,ZIGZAGOON,3,5
-    15,LOTAD,3,5
-    15,TAILLOW,3,5
+    20,PIDGEY,3,5
+    10,SEEDOT,3,5
+    10,LOTAD,3,5
+    10,TAILLOW,3,5
     10,BUDEW,3,5
-    10,SHINX,4,6
-    5,SWABLU,4,6
-    5,RIOLU,4,6
+    5,SHINX,4,6
+    5,POOCHYENA,3,5
+    4,SWABLU,4,6
+    4,SKITTY,3,5
+    1,RIOLU,4,6
+    1,EEVEE,4,6
 #-------------------------------
 [084] # Bramblepath Forest
-Land,12
-    20,WURMPLE,3,5
-    20,VENIPEDE,3,5
-    15,SEWADDLE,3,5
-    15,BUDEW,3,5
+Land,21
+    20,WURMPLE,4,6
+    20,VENIPEDE,4,6
+    10,SEWADDLE,4,6
     10,SHROOMISH,4,6
-    10,PIDGEY,3,5
-    5,SCYTHER,5,7
-    5,ELECTRIKE,4,6
+    10,BUDEW,4,6
+    10,TAILLOW,4,6
+    5,PIDGEY,4,6
+    5,SILCOON,5,7
+    4,CASCOON,5,7
+    4,ELECTRIKE,4,6
+    1,SCYTHER,6,7
+    1,SHINX,5,7
 #-------------------------------
 [085] # Route 3
-Land,11
+Land,21
     20,NIDORANmA,6,8
     20,NIDORANfE,6,8
-    15,BUDEW,6,8
-    15,MEOWTH,6,8
+    10,MEOWTH,6,8
+    10,BUDEW,6,8
+    10,SHINX,7,9
     10,STANTLER,7,9
-    10,SPOINK,7,9
+    5,SPOINK,7,9
+    5,ELECTRIKE,7,9
+    4,SWABLU,7,9
     4,MURKROW,7,9
-    2,TREECKO,6,8
-    2,TORCHIC,6,8
-    2,MUDKIP,6,8
+    1,STARLY,7,9
+    1,EEVEE,7,9
 Water,2
     60,WOOPER,7,9
     30,BUIZEL,7,9
@@ -80,29 +93,20 @@ SuperRod
     20,CORPHISH,10,13
 #-------------------------------
 [106] # Route 4
-Land,11
-    30,GEODUDE,11,13
-    30,MAKUHITA,11,13
-    25,NOSEPASS,11,13
-    15,GLIGAR,11,13
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Land,21
+    20,GEODUDE,11,13
+    20,MAKUHITA,11,13
+    10,NOSEPASS,11,13
+    10,GLIGAR,11,13
+    10,PHANPY,11,13
+    10,MEDITITE,11,13
+    5,ARON,12,14
+    5,SPOINK,11,13
+    4,SANDSHREW,12,14
+    4,ELECTRIKE,12,14
+    1,LARVITAR,12,14
+    1,RIOLU,12,14
+#-------------------------------
 [028] # Natural Park
 Land,21
     20,CATERPIE,10

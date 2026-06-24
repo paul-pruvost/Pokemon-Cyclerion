@@ -128,6 +128,11 @@ Name = Professor
 Gender = Male
 BaseMoney = 100
 #-------------------------------
+[PROFESSOR_Hyacinth]
+Name = Professor
+Gender = Male
+BaseMoney = 100
+#-------------------------------
 [ROCKER]
 Name = Rocker
 Gender = Male
@@ -217,16 +222,6 @@ BaseMoney = 32
 Name = Psychic
 Gender = Female
 BaseMoney = 32
-#-------------------------------
-[SCHOOLBOY]
-Name = Pokémon Trainer
-Gender = Male
-BaseMoney = 16
-#-------------------------------
-[SCHOOLGIRL]
-Name = Pokémon Trainer
-Gender = Female
-BaseMoney = 16
 #-------------------------------
 [SWIMMER_M]
 Name = Swimmer
@@ -329,6 +324,11 @@ Name = Rocket Boss
 Gender = Male
 BaseMoney = 100
 #-------------------------------
+[LEADER_Obscura]
+Name = Boss Obscura
+Gender = Male
+BaseMoney = 100
+#-------------------------------
 [LEADER_Brock]
 Name = Gym Leader
 Gender = Male
@@ -346,6 +346,55 @@ VictoryBGM = Battle victory leader
 [LEADER_Marina]
 Name = Gym Leader
 Gender = Female
+BaseMoney = 100
+BattleBGM = Battle Gym Leader
+VictoryBGM = Battle victory leader
+#-------------------------------
+[LEADER_Sylas]
+Name = Gym Leader
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle Gym Leader
+VictoryBGM = Battle victory leader
+#-------------------------------
+[LEADER_Pernelle]
+Name = Gym Leader
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle Gym Leader
+VictoryBGM = Battle victory leader
+#-------------------------------
+[LEADER_Pyra]
+Name = Gym Leader
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle Gym Leader
+VictoryBGM = Battle victory leader
+#-------------------------------
+[LEADER_Dahlia]
+Name = Gym Leader
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle Gym Leader
+VictoryBGM = Battle victory leader
+#-------------------------------
+[LEADER_Garrick]
+Name = Gym Leader
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle Gym Leader
+VictoryBGM = Battle victory leader
+#-------------------------------
+[LEADER_Gelida]
+Name = Gym Leader
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle Gym Leader
+VictoryBGM = Battle victory leader
+#-------------------------------
+[LEADER_Aldric]
+Name = Gym Leader
+Gender = Male
 BaseMoney = 100
 BattleBGM = Battle Gym Leader
 VictoryBGM = Battle victory leader

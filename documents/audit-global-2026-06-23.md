@@ -142,6 +142,9 @@ Correctifs appliqués depuis l'audit (tracés dans `backlog.md`, en attente de v
 | **F-08** | Maps `[005]`/`[006]` : retrait du misconfig `Outdoor`/`ShowArea`/`BattleBack`, `Name = Willowrise Town`. | Vérification visuelle en éditeur (intérieurs). |
 | **F-19** | `[022]` `Name = Test Town` → `Willowrise Town`. | — |
 | **F-10 / F-16** | `Delta Speed Up/_Main_Script.rb` : HUD de debug (Scene_Map + Scene_Battle, dont le hook fragile) **retiré** ; `echoln` passés sous `if $DEBUG`. | — |
+| **F-05** *(2026-06-24)* | `town_map.txt` `[0] Name` : **Essen → Valora**. | Région `[1]` « Tiall » / map 075 à trancher (cf. F-23). |
+| **F-18** *(2026-06-24)* | `Game.ini` `Title` → **Cyclerion** ; `mkxp.json` `windowTitle` → **Pokémon Cyclerion**. | ⚠️ change le dossier de save (saves « Pokemon Test » à déplacer). |
+| **Town Map** *(2026-06-24)* | Carte Valora : `MapPosition` détectés par script + villes construites placées/renommées (Hearthvale, Mistmere) ; noms réservés pour 10 villes futures. | Vérif en jeu ; Ligue/Route Victoire + autres maps stock (re-placement global). |
 
 ⚠️ **Action requise auteur :** lancer le jeu en maintenant **Ctrl** (ou recompiler via l'éditeur) pour régénérer les `.rxdata` à partir des PBS modifiés, puis tester. Le placement de la **région Valora sur la town map** (`MapPosition`) reste un prérequis géographique pour clore F-03/F-07.
 

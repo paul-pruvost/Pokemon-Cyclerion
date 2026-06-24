@@ -20,7 +20,9 @@ Protocole de securite OBLIGATOIRE :
     - TOUJOURS faire un backup avant d'ecrire une vraie map (save_rxdata le fait).
     - Apres edition, RECOMPILER/tester dans le jeu (l'auteur), car seul RGSS valide
       definitivement le chargement.
-    - Ne jamais editer la geometrie (tiles) par script : c'est le role de RPG Maker XP.
+    - Dessin des tuiles (geometrie) par script : possible via `tools/rxmap.py`
+      (peinture de tuiles regulieres + copie de regions ; voir EDITING_PLAYBOOK section 4).
+      Creation de map neuve : `rxmap.create_map` (clone + Table vierge + MapInfos ; section 4bis).
 
 Dependance : pip install rubymarshal
 """

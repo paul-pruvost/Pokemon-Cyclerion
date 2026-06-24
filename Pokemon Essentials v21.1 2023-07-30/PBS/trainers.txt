@@ -167,3 +167,107 @@ Pokemon = MACHOP,15
 Pokemon = MEDITITE,16
 Pokemon = ABRA,15
 BattleBGM = Battle trainer
+#-------------------------------
+# Boss Obscura (Belladon) — mi-jeu (1er affrontement)
+#-------------------------------
+[LEADER_Obscura,Belladon]
+LoseText = Impossible... Les saisons devaient m'obéir, pas ce gamin !
+AfterBattleText = Profite de ta victoire. Bientôt, je n'aurai plus besoin de me battre : le climat lui-même sera mon armée.
+Pokemon = MIGHTYENA,22
+    Item = SITRUSBERRY
+    Moves = CRUNCH,FIREFANG,THUNDERFANG,SUNNYDAY
+Pokemon = LIEPARD,23
+    Moves = NIGHTSLASH,SUCKERPUNCH,FAKEOUT,NASTYPLOT
+Pokemon = TORKOAL,23
+    Ability = DROUGHT
+    Item = CHARCOAL
+    Moves = FLAMETHROWER,SOLARBEAM,EARTHPOWER,BODYPRESS
+Pokemon = HONCHKROW,25
+    Item = DUSKSTONE
+    Moves = DARKPULSE,HEATWAVE,HURRICANE,SUCKERPUNCH
+Pokemon = HOUNDOOM,26
+    Ability = FLASHFIRE
+    Item = SITRUSBERRY
+    Moves = DARKPULSE,FIREBLAST,SUNNYDAY,NASTYPLOT
+BattleBGM = Battle trainer
+#-------------------------------
+# Pr Hyacinth — défi post-game (équipe de soutien Plante/Fée)
+#-------------------------------
+[PROFESSOR_Hyacinth,Hyacinth]
+LoseText = Magnifique. Tu portes mieux que moi le poids de cette région.
+AfterBattleText = J'ai cofondé Obscura par orgueil, autrefois. Toi, tu protèges Valora par cœur. C'est toute la différence.
+Pokemon = WHIMSICOTT,54
+Pokemon = ROSERADE,55
+Pokemon = TANGROWTH,55
+Pokemon = TOGEKISS,56
+Pokemon = FLORGES,56
+Pokemon = SYLVEON,57
+#-------------------------------
+# Oakridge City — Arène Plante (badge 2) — Printemps
+#-------------------------------
+[LEADER_Sylas,Sylas]
+LoseText = La saison s'éveille en toi... tu as bien fait germer ta force.
+Pokemon = PETILIL,19
+Pokemon = SUNKERN,19
+Pokemon = LILLIGANT,21
+BattleBGM = Battle leader
+#-------------------------------
+# Meadowbrook Town — Arène Insecte (badge 3)
+#-------------------------------
+[LEADER_Pernelle,Pernelle]
+LoseText = Incroyable ! Mon armée silencieuse n'a rien pu faire...
+Pokemon = DUSTOX,23
+Pokemon = BEEDRILL,24
+Pokemon = LEAVANNY,25
+BattleBGM = Battle leader
+#-------------------------------
+# Emberfall City — Arène Feu (badge 4) — Été
+#-------------------------------
+[LEADER_Pyra,Pyra]
+LoseText = Ha ! Ta flamme brûle plus fort que la chaleur de mon été.
+Pokemon = GROWLITHE,28
+Pokemon = MAGCARGO,28
+Pokemon = TORKOAL,29
+Pokemon = ARCANINE,30
+BattleBGM = Battle leader
+#-------------------------------
+# Thornbury Town — Arène Poison (badge 5)
+#-------------------------------
+[LEADER_Dahlia,Dahlia]
+LoseText = Mon venin n'a pas eu raison de toi... élégant, vraiment.
+Pokemon = SKUNTANK,32
+Pokemon = DRAPION,33
+Pokemon = AMOONGUSS,33
+Pokemon = ROSERADE,34
+BattleBGM = Battle leader
+#-------------------------------
+# Ridgeforth City — Arène Roche/Sol (badge 6) — Automne
+#-------------------------------
+[LEADER_Garrick,Garrick]
+LoseText = La pierre a cédé... comme les feuilles tombent en automne.
+Pokemon = SUDOWOODO,37
+Pokemon = GOLEM,38
+Pokemon = DONPHAN,38
+Pokemon = RHYPERIOR,39
+BattleBGM = Battle leader
+#-------------------------------
+# Frostgate City — Arène Glace (badge 7) — Hiver
+#-------------------------------
+[LEADER_Gelida,Gelida]
+LoseText = L'hiver a révélé ta vraie solidité. Je m'incline.
+Pokemon = GLALIE,41
+Pokemon = WALREIN,42
+Pokemon = ABOMASNOW,42
+Pokemon = JYNX,43
+BattleBGM = Battle leader
+#-------------------------------
+# Hearthvale City — Arène Dragon (badge 8) — dernier rempart
+#-------------------------------
+[LEADER_Aldric,Aldric]
+LoseText = Les dragons t'ont reconnu comme leur égal. La Ligue t'attend.
+Pokemon = FRAXURE,45
+Pokemon = ALTARIA,45
+Pokemon = FLYGON,46
+Pokemon = GARCHOMP,47
+Pokemon = DRAGONITE,48
+BattleBGM = Battle leader

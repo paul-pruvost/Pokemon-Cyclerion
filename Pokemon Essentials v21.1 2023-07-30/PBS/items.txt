@@ -6571,3 +6571,35 @@ Pocket = 8
 Price = 0
 Flags = KeyItem
 Description = Left by Sprinis, a talisman that channels storms.
+#-------------------------------
+[BLAZECHARM]
+Name = Blaze Charm
+NamePlural = Blaze Charms
+Pocket = 8
+Price = 0
+Flags = KeyItem
+Description = Left by Summis, a talisman that radiates the heat of summer.
+#-------------------------------
+[TIDECHARM]
+Name = Tide Charm
+NamePlural = Tide Charms
+Pocket = 8
+Price = 0
+Flags = KeyItem
+Description = Left by Autis, a talisman that carries the rhythm of autumn tides.
+#-------------------------------
+[FROSTCHARM]
+Name = Frost Charm
+NamePlural = Frost Charms
+Pocket = 8
+Price = 0
+Flags = KeyItem
+Description = Left by Wintis, a talisman that holds the stillness of deep winter.
+#-------------------------------
+[CHROMACHARM]
+Name = Chroma Charm
+NamePlural = Chroma Charms
+Pocket = 8
+Price = 0
+Flags = KeyItem
+Description = A radiant talisman gifted by the professor. Proof of mastery over all four seasons.
